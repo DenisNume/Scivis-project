@@ -4,6 +4,12 @@ Authors: Mattia Numeroso and Denis Guareschi.
 
 Does adding DNA copy number alterations (CNA) to mRNA expression help to find tumors that share the same estrogen receptor (ER) status? The project compares three similarity networks on the same 1,980 METABRIC patients, all those with matched mRNA and CNA measured on the same primary tumor sample. The first network uses mRNA, the second uses CNA, and the third combines both with Similarity Network Fusion (SNF).
 
+## Why ER is the reference label, and why it is only descriptive
+
+**Biology.** The estrogen receptor is a protein (encoded by the gene ESR1) that, when estrogen binds to it, switches on genes that drive cell growth. Tumors that express it (ER+) and tumors that do not (ER−) run quite different gene programs, ER+ being mostly "luminal" and ER− often "basal-like" or HER2-driven. The status also guides therapy: hormone therapy is used for ER+ tumors. It is therefore one of the main ways in which breast cancers differ, and a sensible question to ask of a similarity network: do similar patients share it?
+
+**Descriptive use.** ER is measured separately, by immunohistochemistry on the tissue, and it is never used to select genes, build the networks or compute the groups. We use it afterwards to describe what the networks and groups contain. Agreement with ER does not prove that the groups are "correct", that they are new subtypes, or that CNA causes the differences. Two caveats: the comparison is not on equal terms, because the mRNA genes include ESR1 and other ER-related genes; and the number of groups k is chosen using ER and subtype, so that choice is not purely unsupervised. The KNN step is the only place where ER labels are used to predict: it estimates the 43 missing values, which never enter the metrics.
+
 ## Main result
 
 Among the ten nearest neighbors, the mean share with the same ER status, weighting ER+ and ER− equally, is **86.3% for mRNA**, **70.9% for CNA** and **83.2% for SNF**. In this sample, the fusion greatly improves CNA alone and stays slightly below mRNA. Of the 1,980 patients, 1,937 have a usable ER status (1,498 ER+ and 439 ER−).
