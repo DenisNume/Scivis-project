@@ -1,0 +1,53 @@
+{
+  "source": "https://github.com/cBioPortal/datahub/tree/master/public/brca_metabric",
+  "available_samples": {
+    "mrna": 1980,
+    "cna": 2173,
+    "in_common": 1980,
+    "primaries_in_common": 1980,
+    "unique_primary_patients": 1980
+  },
+  "analyzed_patients": 1980,
+  "er_ihc": {
+    "Positive": 1498,
+    "Negative": 439,
+    "Missing": 43
+  },
+  "subtypes": {
+    "LumA": 700,
+    "LumB": 475,
+    "Her2": 224,
+    "claudin-low": 218,
+    "Basal": 209,
+    "Normal": 148,
+    "Missing": 6
+  },
+  "features_per_modality": 500,
+  "cna_twin_threshold": 0.9,
+  "gene_filters": {
+    "mrna": {
+      "original_rows": 20603,
+      "rows_with_coverage": 20603,
+      "eligible_rows": 20603,
+      "eligible_distinct_genes": 20384,
+      "without_twins": false
+    },
+    "cna": {
+      "original_rows": 22544,
+      "rows_with_coverage": 22544,
+      "eligible_rows": 22544,
+      "eligible_distinct_genes": 22542,
+      "without_twins": true
+    }
+  },
+  "imputed_cells": {
+    "mrna": 1,
+    "cna": 125
+  },
+  "sha256_sources": {
+    "data_clinical_patient.txt": "2a6bbadc6e4b2b07c0505559d438da959fc5c9aba55c7194abc394e2d6454995",
+    "data_clinical_sample.txt": "9a2291e065e2a0a5337b4eaeb09836e70b1bc3e1ed17714a013b53515697e6dc",
+    "data_mrna_illumina_microarray.txt": "4470069455a4ed38ffed5d12513e468bbf5b9a57d66fa1162e7bd9a64889ab7a",
+    "data_cna.txt": "45c9bb67a8ec460de599e88b6c4a9a3014e0c43e443f6c94848cfe2fc4c99a0e"
+  }
+}

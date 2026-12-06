@@ -1,0 +1,773 @@
+{
+  "n_patients": 1980,
+  "k_cluster": 2,
+  "n_neighbors": 10,
+  "n_known_er": 1937,
+  "n_known_subtypes": 1974,
+  "balanced_reference": 0.49974173553719003,
+  "raw_reference": 0.6492712595519184,
+  "er": {
+    "Positive": 1498,
+    "Negative": 439,
+    "Missing": 43
+  },
+  "metrics": {
+    "mrna": {
+      "raw": 0.8955085183273104,
+      "balanced": 0.8631983114920121,
+      "per_class": {
+        "Positive": 0.9222963951935914,
+        "Negative": 0.8041002277904328
+      },
+      "ari_er": 0.6267966775347468,
+      "ari_subtype": 0.21028399358927066,
+      "groups": [
+        1558,
+        422
+      ]
+    },
+    "cna": {
+      "raw": 0.8046979865771813,
+      "balanced": 0.7094761884486833,
+      "per_class": {
+        "Positive": 0.8836448598130842,
+        "Negative": 0.5353075170842825
+      },
+      "ari_er": 0.03234318595434381,
+      "ari_subtype": 0.040460163653879944,
+      "groups": [
+        1833,
+        147
+      ]
+    },
+    "snf": {
+      "raw": 0.8752194114610223,
+      "balanced": 0.8324475154420017,
+      "per_class": {
+        "Positive": 0.9106809078771696,
+        "Negative": 0.7542141230068338
+      },
+      "ari_er": 0.3786719520993295,
+      "ari_subtype": 0.21708922342724118,
+      "groups": [
+        697,
+        1283
+      ]
+    }
+  },
+  "sensitivity": {
+    "mrna": {
+      "balanced_er_neighbors": {
+        "5": 0.8689440134302076,
+        "10": 0.8631983114920121,
+        "20": 0.8600683979550563
+      },
+      "ari_er_per_k": {
+        "2": 0.6267966775347468,
+        "3": 0.2647228586104241,
+        "4": 0.21999671929721004,
+        "5": 0.2423063051156935,
+        "6": 0.18130046627670077
+      },
+      "per_k": {
+        "2": {
+          "sizes": [
+            1558,
+            422
+          ],
+          "smallest_group_share": 0.21313131313131314,
+          "ari_er": 0.6267966775347468,
+          "ari_subtype": 0.21028399358927066
+        },
+        "3": {
+          "sizes": [
+            753,
+            308,
+            919
+          ],
+          "smallest_group_share": 0.15555555555555556,
+          "ari_er": 0.2647228586104241,
+          "ari_subtype": 0.196423370528252
+        },
+        "4": {
+          "sizes": [
+            451,
+            228,
+            520,
+            781
+          ],
+          "smallest_group_share": 0.11515151515151516,
+          "ari_er": 0.21999671929721004,
+          "ari_subtype": 0.25363984017511565
+        },
+        "5": {
+          "sizes": [
+            581,
+            378,
+            226,
+            773,
+            22
+          ],
+          "smallest_group_share": 0.011111111111111112,
+          "ari_er": 0.2423063051156935,
+          "ari_subtype": 0.2751802060742002
+        },
+        "6": {
+          "sizes": [
+            632,
+            502,
+            324,
+            221,
+            284,
+            17
+          ],
+          "smallest_group_share": 0.008585858585858586,
+          "ari_er": 0.18130046627670077,
+          "ari_subtype": 0.24686860139543018
+        }
+      },
+      "chosen_k": 2
+    },
+    "cna": {
+      "balanced_er_neighbors": {
+        "5": 0.7173522175353015,
+        "10": 0.7094761884486833,
+        "20": 0.697810444297788
+      },
+      "ari_er_per_k": {
+        "2": 0.03234318595434381,
+        "3": 0.04760627190226985,
+        "4": -0.04306890739143071,
+        "5": 0.0028838930360516363,
+        "6": 0.04981096897051444
+      },
+      "per_k": {
+        "2": {
+          "sizes": [
+            1833,
+            147
+          ],
+          "smallest_group_share": 0.07424242424242425,
+          "ari_er": 0.03234318595434381,
+          "ari_subtype": 0.040460163653879944
+        },
+        "3": {
+          "sizes": [
+            1802,
+            5,
+            173
+          ],
+          "smallest_group_share": 0.0025252525252525255,
+          "ari_er": 0.04760627190226985,
+          "ari_subtype": 0.0472867661905186
+        },
+        "4": {
+          "sizes": [
+            1492,
+            5,
+            202,
+            281
+          ],
+          "smallest_group_share": 0.0025252525252525255,
+          "ari_er": -0.04306890739143071,
+          "ari_subtype": 0.012858871277726516
+        },
+        "5": {
+          "sizes": [
+            763,
+            202,
+            5,
+            761,
+            249
+          ],
+          "smallest_group_share": 0.0025252525252525255,
+          "ari_er": 0.0028838930360516363,
+          "ari_subtype": 0.04359425454966257
+        },
+        "6": {
+          "sizes": [
+            935,
+            5,
+            393,
+            94,
+            160,
+            393
+          ],
+          "smallest_group_share": 0.0025252525252525255,
+          "ari_er": 0.04981096897051444,
+          "ari_subtype": 0.07171890340061134
+        }
+      },
+      "chosen_k": 2
+    },
+    "snf": {
+      "balanced_er_neighbors": {
+        "5": 0.8420969797239144,
+        "10": 0.8324475154420017,
+        "20": 0.819867378220315
+      },
+      "ari_er_per_k": {
+        "2": 0.3786719520993295,
+        "3": 0.013112641721580531,
+        "4": 0.15551763011141123,
+        "5": 0.20354588610792615,
+        "6": 0.1429473775410937
+      },
+      "per_k": {
+        "2": {
+          "sizes": [
+            697,
+            1283
+          ],
+          "smallest_group_share": 0.352020202020202,
+          "ari_er": 0.3786719520993295,
+          "ari_subtype": 0.21708922342724118
+        },
+        "3": {
+          "sizes": [
+            627,
+            252,
+            1101
+          ],
+          "smallest_group_share": 0.12727272727272726,
+          "ari_er": 0.013112641721580531,
+          "ari_subtype": 0.12591803388452075
+        },
+        "4": {
+          "sizes": [
+            226,
+            511,
+            614,
+            629
+          ],
+          "smallest_group_share": 0.11414141414141414,
+          "ari_er": 0.15551763011141123,
+          "ari_subtype": 0.24408665911794514
+        },
+        "5": {
+          "sizes": [
+            205,
+            231,
+            695,
+            270,
+            579
+          ],
+          "smallest_group_share": 0.10353535353535354,
+          "ari_er": 0.20354588610792615,
+          "ari_subtype": 0.3045467899946787
+        },
+        "6": {
+          "sizes": [
+            200,
+            548,
+            251,
+            337,
+            438,
+            206
+          ],
+          "smallest_group_share": 0.10101010101010101,
+          "ari_er": 0.1429473775410937,
+          "ari_subtype": 0.2360052291465171
+        }
+      },
+      "chosen_k": 2
+    }
+  },
+  "projections": {
+    "mrna": {
+      "variance": [
+        0.16898010055800566,
+        0.08018808401893165
+      ],
+      "trustworthiness": {
+        "pca": 0.8273108020906443,
+        "tsne": 0.9477743070820189
+      }
+    },
+    "cna": {
+      "variance": [
+        0.0847557485323851,
+        0.06561942477920099
+      ],
+      "trustworthiness": {
+        "pca": 0.6472407711628887,
+        "tsne": 0.815377933059277
+      }
+    },
+    "snf": {
+      "variance": [
+        0.20795016664433508,
+        0.20465751263933513
+      ],
+      "trustworthiness": {
+        "pca": 0.8351938833486301,
+        "tsne": 0.9966939180555877
+      }
+    }
+  },
+  "cases": [
+    {
+      "role": "Largest increase",
+      "sample": "MB-5454",
+      "er": "Positive",
+      "agreement": {
+        "mrna": 3,
+        "cna": 8,
+        "snf": 10
+      },
+      "neighbors": {
+        "mrna": [
+          {
+            "SAMPLE_ID": "MB-7207",
+            "ER_IHC": "Negative"
+          },
+          {
+            "SAMPLE_ID": "MB-4154",
+            "ER_IHC": "Positive"
+          },
+          {
+            "SAMPLE_ID": "MB-5312",
+            "ER_IHC": "Negative"
+          },
+          {
+            "SAMPLE_ID": "MB-4952",
+            "ER_IHC": "Negative"
+          },
+          {
+            "SAMPLE_ID": "MB-3031",
+            "ER_IHC": "Negative"
+          },
+          {
+            "SAMPLE_ID": "MB-4904",
+            "ER_IHC": "Negative"
+          },
+          {
+            "SAMPLE_ID": "MB-6160",
+            "ER_IHC": "Negative"
+          },
+          {
+            "SAMPLE_ID": "MB-0532",
+            "ER_IHC": "Negative"
+          },
+          {
+            "SAMPLE_ID": "MB-6001",
+            "ER_IHC": "Positive"
+          },
+          {
+            "SAMPLE_ID": "MB-5350",
+            "ER_IHC": "Positive"
+          }
+        ],
+        "cna": [
+          {
+            "SAMPLE_ID": "MB-7196",
+            "ER_IHC": "Positive"
+          },
+          {
+            "SAMPLE_ID": "MB-5338",
+            "ER_IHC": "Positive"
+          },
+          {
+            "SAMPLE_ID": "MB-5513",
+            "ER_IHC": "Positive"
+          },
+          {
+            "SAMPLE_ID": "MB-0650",
+            "ER_IHC": "Positive"
+          },
+          {
+            "SAMPLE_ID": "MB-4003",
+            "ER_IHC": "Positive"
+          },
+          {
+            "SAMPLE_ID": "MB-5655",
+            "ER_IHC": "Negative"
+          },
+          {
+            "SAMPLE_ID": "MB-6011",
+            "ER_IHC": "Positive"
+          },
+          {
+            "SAMPLE_ID": "MB-5163",
+            "ER_IHC": "Positive"
+          },
+          {
+            "SAMPLE_ID": "MB-2801",
+            "ER_IHC": "Positive"
+          },
+          {
+            "SAMPLE_ID": "MB-0401",
+            "ER_IHC": "Negative"
+          }
+        ],
+        "snf": [
+          {
+            "SAMPLE_ID": "MB-0882",
+            "ER_IHC": "Positive"
+          },
+          {
+            "SAMPLE_ID": "MB-0490",
+            "ER_IHC": "Positive"
+          },
+          {
+            "SAMPLE_ID": "MB-6048",
+            "ER_IHC": "Positive"
+          },
+          {
+            "SAMPLE_ID": "MB-6239",
+            "ER_IHC": "Positive"
+          },
+          {
+            "SAMPLE_ID": "MB-6146",
+            "ER_IHC": "Positive"
+          },
+          {
+            "SAMPLE_ID": "MB-4832",
+            "ER_IHC": "Positive"
+          },
+          {
+            "SAMPLE_ID": "MB-0553",
+            "ER_IHC": "Positive"
+          },
+          {
+            "SAMPLE_ID": "MB-0650",
+            "ER_IHC": "Positive"
+          },
+          {
+            "SAMPLE_ID": "MB-7280",
+            "ER_IHC": "Positive"
+          },
+          {
+            "SAMPLE_ID": "MB-3363",
+            "ER_IHC": "Positive"
+          }
+        ]
+      }
+    },
+    {
+      "role": "Largest decrease",
+      "sample": "MB-5483",
+      "er": "Negative",
+      "agreement": {
+        "mrna": 10,
+        "cna": 6,
+        "snf": 2
+      },
+      "neighbors": {
+        "mrna": [
+          {
+            "SAMPLE_ID": "MB-3556",
+            "ER_IHC": "Negative"
+          },
+          {
+            "SAMPLE_ID": "MB-0438",
+            "ER_IHC": "Negative"
+          },
+          {
+            "SAMPLE_ID": "MB-7059",
+            "ER_IHC": "Negative"
+          },
+          {
+            "SAMPLE_ID": "MB-3866",
+            "ER_IHC": "Negative"
+          },
+          {
+            "SAMPLE_ID": "MB-0391",
+            "ER_IHC": "Negative"
+          },
+          {
+            "SAMPLE_ID": "MB-6224",
+            "ER_IHC": "Negative"
+          },
+          {
+            "SAMPLE_ID": "MB-6116",
+            "ER_IHC": "Negative"
+          },
+          {
+            "SAMPLE_ID": "MB-5458",
+            "ER_IHC": "Negative"
+          },
+          {
+            "SAMPLE_ID": "MB-5229",
+            "ER_IHC": "Negative"
+          },
+          {
+            "SAMPLE_ID": "MB-6085",
+            "ER_IHC": "Negative"
+          }
+        ],
+        "cna": [
+          {
+            "SAMPLE_ID": "MB-0615",
+            "ER_IHC": "Negative"
+          },
+          {
+            "SAMPLE_ID": "MB-6363",
+            "ER_IHC": "Negative"
+          },
+          {
+            "SAMPLE_ID": "MB-5549",
+            "ER_IHC": "Negative"
+          },
+          {
+            "SAMPLE_ID": "MB-5346",
+            "ER_IHC": "Negative"
+          },
+          {
+            "SAMPLE_ID": "MB-0594",
+            "ER_IHC": "Positive"
+          },
+          {
+            "SAMPLE_ID": "MB-5101",
+            "ER_IHC": "Positive"
+          },
+          {
+            "SAMPLE_ID": "MB-4341",
+            "ER_IHC": "Negative"
+          },
+          {
+            "SAMPLE_ID": "MB-3506",
+            "ER_IHC": "Positive"
+          },
+          {
+            "SAMPLE_ID": "MB-5640",
+            "ER_IHC": "Positive"
+          },
+          {
+            "SAMPLE_ID": "MB-3556",
+            "ER_IHC": "Negative"
+          }
+        ],
+        "snf": [
+          {
+            "SAMPLE_ID": "MB-6363",
+            "ER_IHC": "Negative"
+          },
+          {
+            "SAMPLE_ID": "MB-5349",
+            "ER_IHC": "Positive"
+          },
+          {
+            "SAMPLE_ID": "MB-4212",
+            "ER_IHC": "Positive"
+          },
+          {
+            "SAMPLE_ID": "MB-4213",
+            "ER_IHC": "Positive"
+          },
+          {
+            "SAMPLE_ID": "MB-7231",
+            "ER_IHC": "Positive"
+          },
+          {
+            "SAMPLE_ID": "MB-7234",
+            "ER_IHC": "Positive"
+          },
+          {
+            "SAMPLE_ID": "MB-7128",
+            "ER_IHC": "Positive"
+          },
+          {
+            "SAMPLE_ID": "MB-5109",
+            "ER_IHC": "Positive"
+          },
+          {
+            "SAMPLE_ID": "MB-7035",
+            "ER_IHC": "Negative"
+          },
+          {
+            "SAMPLE_ID": "MB-5044",
+            "ER_IHC": "Positive"
+          }
+        ]
+      }
+    }
+  ],
+  "knn": {
+    "k": 10,
+    "per_network": {
+      "mrna": {
+        "balanced_accuracy": 0.9159372709550471,
+        "raw_accuracy": 0.9359834796076407,
+        "er_positive_sensitivity": 0.9526034712950601,
+        "er_negative_specificity": 0.8792710706150342
+      },
+      "cna": {
+        "balanced_accuracy": 0.761235937970445,
+        "raw_accuracy": 0.8673205988642231,
+        "er_positive_sensitivity": 0.9552736982643525,
+        "er_negative_specificity": 0.5671981776765376
+      },
+      "snf": {
+        "balanced_accuracy": 0.9017193767848399,
+        "raw_accuracy": 0.9339184305627258,
+        "er_positive_sensitivity": 0.9606141522029372,
+        "er_negative_specificity": 0.8428246013667426
+      }
+    },
+    "best_network": "mrna",
+    "n_estimated": 43,
+    "estimated": {
+      "Positive": 32,
+      "Negative": 11
+    }
+  },
+  "explanation": {
+    "mrna": {
+      "k": 2,
+      "group_sizes": [
+        1558,
+        422
+      ],
+      "group_too_small": false,
+      "surrogate_accuracy": 0.9709708034970097,
+      "mrna_importance_share": 0.9829924485360144,
+      "top10": [
+        {
+          "variable": "mRNA:AGR3",
+          "importance": 0.04299530648842615
+        },
+        {
+          "variable": "mRNA:ESR1",
+          "importance": 0.0396586613110982
+        },
+        {
+          "variable": "mRNA:CA12",
+          "importance": 0.03398850490790342
+        },
+        {
+          "variable": "mRNA:GATA3",
+          "importance": 0.032769589395175054
+        },
+        {
+          "variable": "mRNA:TBC1D9",
+          "importance": 0.027648202645874212
+        },
+        {
+          "variable": "mRNA:SRARP",
+          "importance": 0.025934461440803417
+        },
+        {
+          "variable": "mRNA:NAT1",
+          "importance": 0.023308789834812958
+        },
+        {
+          "variable": "mRNA:MLPH",
+          "importance": 0.02304252999269806
+        },
+        {
+          "variable": "mRNA:SLC39A6",
+          "importance": 0.019036083880336487
+        },
+        {
+          "variable": "mRNA:AFF3",
+          "importance": 0.01899417885871536
+        }
+      ]
+    },
+    "cna": {
+      "k": 2,
+      "group_sizes": [
+        1833,
+        147
+      ],
+      "group_too_small": false,
+      "surrogate_accuracy": 0.9750826680917866,
+      "mrna_importance_share": 0.08184396289029912,
+      "top10": [
+        {
+          "variable": "CNA:SRGAP2-AS1",
+          "importance": 0.03623655532549157
+        },
+        {
+          "variable": "CNA:WWOX",
+          "importance": 0.02139587038343428
+        },
+        {
+          "variable": "CNA:CAPN2",
+          "importance": 0.02128613987612948
+        },
+        {
+          "variable": "CNA:MIR5191",
+          "importance": 0.021045886354393046
+        },
+        {
+          "variable": "CNA:ADAMTS18",
+          "importance": 0.020834767510098585
+        },
+        {
+          "variable": "CNA:SLC35F3",
+          "importance": 0.020541304768206516
+        },
+        {
+          "variable": "CNA:CFH",
+          "importance": 0.018869620140694012
+        },
+        {
+          "variable": "CNA:KCNH1",
+          "importance": 0.0178323528385926
+        },
+        {
+          "variable": "CNA:FMN2",
+          "importance": 0.014771161389080379
+        },
+        {
+          "variable": "CNA:FENDRR",
+          "importance": 0.014630805153963778
+        }
+      ]
+    },
+    "snf": {
+      "k": 2,
+      "group_sizes": [
+        697,
+        1283
+      ],
+      "group_too_small": false,
+      "surrogate_accuracy": 0.9342930564237557,
+      "mrna_importance_share": 0.6436003954979364,
+      "top10": [
+        {
+          "variable": "mRNA:ESR1",
+          "importance": 0.022493161088599636
+        },
+        {
+          "variable": "mRNA:CA12",
+          "importance": 0.021157319755882257
+        },
+        {
+          "variable": "mRNA:AGR3",
+          "importance": 0.02111713232162648
+        },
+        {
+          "variable": "mRNA:GATA3",
+          "importance": 0.01916397415279306
+        },
+        {
+          "variable": "CNA:FENDRR",
+          "importance": 0.017664815381769398
+        },
+        {
+          "variable": "mRNA:PSAT1",
+          "importance": 0.016352307353997477
+        },
+        {
+          "variable": "CNA:ADAMTS18",
+          "importance": 0.01573386069234679
+        },
+        {
+          "variable": "mRNA:NAT1",
+          "importance": 0.01565554183103969
+        },
+        {
+          "variable": "CNA:MTSS1L",
+          "importance": 0.015441792982246768
+        },
+        {
+          "variable": "mRNA:TBC1D9",
+          "importance": 0.015047793866311015
+        }
+      ]
+    }
+  }
+}
